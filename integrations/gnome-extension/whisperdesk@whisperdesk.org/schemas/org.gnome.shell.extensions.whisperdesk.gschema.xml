@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.whisperdesk" path="/org/gnome/shell/extensions/whisperdesk/">
+    <key name="toggle-shortcut" type="as">
+      <default><![CDATA[['<Super><Alt>d']]]></default>
+      <summary>Toggle Dictation Shortcut</summary>
+      <description>Global keyboard shortcut to toggle WhisperDesk voice recording.</description>
+    </key>
+  </schema>
+</schemalist>
+

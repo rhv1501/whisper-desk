@@ -1,0 +1,10 @@
+[package]
+name = "poc-whisper"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1.0"
+hound = "3.5"
+whisper-rs = "0.16"
+

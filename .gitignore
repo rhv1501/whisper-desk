@@ -1,0 +1,45 @@
+# Dependencies & Package Managers
+node_modules/
+.pnpm-store/
+
+# Frontend Build Outputs
+dist/
+dist-ssr/
+*.local
+
+# Rust & Cargo Build Artifacts
+target/
+**/target/
+**/*.rs.bk
+
+# Tauri Generated & Bundled Outputs
+src-tauri/gen/
+src-tauri/WixTools/
+
+# WhisperDesk Local Data, Models, Recordings & Secrets
+*.bin
+*.bin.part
+*.wav
+*.db
+*.db-shm
+*.db-wal
+*restore-token*
+remote_desktop_token
+
+# GNOME Extension Compiled Schema (rebuilt via glib-compile-schemas)
+integrations/gnome-extension/**/schemas/gschemas.compiled
+
+# Environment & Logs
+.env
+.env.*
+*.log
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+

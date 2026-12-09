@@ -1,0 +1,9 @@
+{
+  "uuid": "whisperdesk@whisperdesk.org",
+  "name": "WhisperDesk Shortcut Bridge",
+  "description": "Minimal global keyboard shortcut bridge over D-Bus for WhisperDesk on GNOME Wayland.",
+  "shell-version": ["48", "49", "50"],
+  "settings-schema": "org.gnome.shell.extensions.whisperdesk",
+  "version": 1
+}
+

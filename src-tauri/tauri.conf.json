@@ -1,0 +1,55 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "WhisperDesk",
+  "version": "0.1.0",
+  "identifier": "org.whisperdesk.app",
+  "build": {
+    "beforeDevCommand": "pnpm dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "pnpm build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "WhisperDesk",
+        "width": 960,
+        "height": 640,
+        "minWidth": 720,
+        "minHeight": 500
+      },
+      {
+        "label": "widget",
+        "title": "WhisperDesk Indicator",
+        "url": "index.html?view=widget",
+        "width": 260,
+        "height": 58,
+        "resizable": false,
+        "decorations": false,
+        "transparent": true,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "visible": false,
+        "focus": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["rpm"],
+    "linux": {
+      "rpm": {
+        "depends": [
+          "webkit2gtk4.1",
+          "pipewire",
+          "xdg-desktop-portal-gnome"
+        ]
+      }
+    }
+  }
+}
+
